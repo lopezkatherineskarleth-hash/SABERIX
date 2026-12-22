@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5e9e8">
+    <title>SABERIX | Aprende jugando</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="pantallaBienvenida" class="pantalla-bienvenida">
+    <h1>SABER<span>IX</span></h1>
+    <p>Aprende, juega y supera tus límites.</p>
+
+    <button id="btnEntrar" class="btn-entrar">
+        EMPEZAR A JUGAR
+    </button>
+</div>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <div class="logo">SABER<span>IX</span></div>
+
+        <div class="header-info">
+            <span class="xp-badge">⭐ 0 XP</span>
+            <button class="sound-btn" id="btnSonido">🔊</button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- PANTALLA DE INICIO -->
+        <section id="inicio" class="screen active">
+
+            <div class="hero">
+                <div class="hero-text">
+                    <span class="eyebrow">🌟 ¡BIENVENIDO A SABERIX!</span>
+
+                    <h1>Aprende, juega y supera tus límites.</h1>
+
+                    <p>
+                        Pon a prueba tus conocimientos, descubre nuevas
+                        curiosidades y diviértete mientras aprendes.
+                    </p>
+
+                    <div class="hero-buttons">
+                        <button id="btnComenzar" class="primary-btn">
+                            ¡Comenzar a jugar! →
+                        </button>
+
+                        <button id="btnPerfil" class="secondary-btn">
+                            Mi perfil
+                        </button>
+                    </div>
+                </div>
+
+                <div class="mascot">
+                    <div class="mascot-face">🤖</div>
+                    <span>¡Tú puedes!</span>
+                </div>
+            </div>
+
+            <!-- ESTADÍSTICAS -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <span>🎮</span>
+                    <h3 id="statPartidas">0</h3>
+                    <p>Partidas jugadas</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>✅</span>
+                    <h3 id="statCorrectas">0</h3>
+                    <p>Respuestas correctas</p>
+                </div>
+
+                <div class="stat-card">
+                    <span>🏆</span>
+                    <h3 id="statRecord">0</h3>
+                    <p>Mejor puntuación</p>
+                </div>
+
+            </div>
+
+            <!-- MISIONES -->
+            <div class="missions-card">
+                <h2>🎯 Tus misiones</h2>
+                <p>Completa desafíos y consigue experiencia.</p>
+
+                <div class="mission">
+                    <span>🎮 Juega tu primera partida</span>
+                    <strong>+20 XP</strong>
+                </div>
+
+                <div class="mission">
+                    <span>⭐ Consigue 50 puntos</span>
+                    <strong>+30 XP</strong>
+                </div>
+
+                <div class="mission">
+                    <span>🧠 Responde 10 preguntas</span>
+                    <strong>+50 XP</strong>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- PANTALLA DE CATEGORÍAS -->
+        <section id="categorias" class="screen">
+
+            <div class="section-heading">
+                <span class="eyebrow">PREPÁRATE PARA EL RETO</span>
+                <h1>¡Es hora de jugar!</h1>
+                <p>Selecciona tu modalidad de juego.</p>
+            </div>
+
+            <!-- MODALIDADES -->
+            <h2 class="subheading">🎮 Modos de juego</h2>
+
+            <div class="modes-grid">
+
+                <button class="mode-card" data-mode="clasico">
+                    <span>🌸</span>
+                    <strong>Clásico</strong>
+                    <small>Juega tranquilamente</small>
+                </button>
+
+                <button class="mode-card" data-mode="tiempo">
+                    <span>⏱️</span>
+                    <strong>Contrarreloj</strong>
+                    <small>15 segundos por pregunta</small>
+                </button>
+
+                <button class="mode-card" data-mode="supervivencia">
+                    <span>🔥</span>
+                    <strong>Supervivencia</strong>
+                    <small>Desafía tus conocimientos</small>
+                </button>
+
+                <button class="mode-card" data-mode="experto">
+                    <span>👑</span>
+                    <strong>Experto</strong>
+                    <small>Gana más experiencia</small>
+                </button>
+
+            </div>
+
+            <!-- CATEGORÍAS -->
+            <h2 class="subheading">📚 Elige una categoría</h2>
+
+            <div class="categories-grid">
+
+                <button class="category-card" data-category="Matemáticas">
+                    <span>📐</span>
+                    <strong>Matemáticas</strong>
+                </button>
+
+                <button class="category-card" data-category="Ciencias">
+                    <span>🔬</span>
+                    <strong>Ciencias</strong>
+                </button>
+
+                <button class="category-card" data-category="Historia">
+                    <span>🏛️</span>
+                    <strong>Historia</strong>
+                </button>
+
+                <button class="category-card" data-category="Lengua">
+                    <span>📖</span>
+                    <strong>Lengua</strong>
+                </button>
+
+                <button class="category-card" data-category="Tecnología">
+                    <span>💻</span>
+                    <strong>Tecnología</strong>
+                </button>
+
+                <button class="category-card" data-category="Cultura general">
+                    <span>🌎</span>
+                    <strong>Cultura general</strong>
+                </button>
+
+            </div>
+
+            <button class="back-btn" id="btnVolverInicio">
+                ← Volver al inicio
+            </button>
+
+        </section>
+
+
+        <!-- PANTALLA DE JUEGO -->
+        <section id="juego" class="screen">
+
+            <div class="game-header">
+                <span id="gameCategory">📚 Categoría</span>
+                <span id="gameProgress">Pregunta 1 de 10</span>
+                <span id="gameTimer">⏱️ --</span>
+                <div id="contenedorVidas" class="contenedor-vidas" style="display: none;">
+    <span class="corazon">❤️</span>
+    <span class="corazon">❤️</span>
+    <span class="corazon">❤️</span>
+</div>
+            </div>
+
+
+
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+
+            <div class="question-card">
+                <span class="eyebrow">PON A PRUEBA TUS CONOCIMIENTOS</span>
+
+                <h2 id="questionText">Pregunta</h2>
+
+                <div id="answersContainer" class="answers-grid"></div>
+
+                <p id="feedback"></p>
+            </div>
+
+        </section>
+
+
+        <!-- PANTALLA DE RESULTADOS -->
+        <section id="resultados" class="screen">
+
+            <div class="result-card">
+                <span class="result-icon">🏆</span>
+
+                <h1>¡Buen trabajo!</h1>
+
+                <p>Has terminado tu partida.</p>
+
+                <div class="result-score">
+                    <strong id="finalScore">0</strong>
+                    <span>Puntos obtenidos</span>
+                </div>
+
+                <p id="resultMessage"></p>
+
+                <button id="btnJugarOtraVez" class="primary-btn">
+                    Volver a jugar
+                </button>
+
+                <button id="btnInicioResultados" class="secondary-btn">
+                    Ir al inicio
+                </button>
+            </div>
+
+        </section>
+
+
+        <!-- PANTALLA DE PERFIL -->
+        <section id="perfil" class="screen">
+
+            <div class="section-heading">
+                <span class="eyebrow">TU PROGRESO</span>
+                <h1>Mi perfil 👤</h1>
+                <p>Conoce tus avances en SABERIX.</p>
+            </div>
+
+            <div class="profile-card">
+                <div class="profile-avatar">🤖</div>
+
+                <h2>Explorador SABERIX</h2>
+
+                <p>Nivel <span id="profileLevel">1</span></p>
+
+                <div class="profile-xp">
+                    <span id="profileXP">0 XP</span>
+                </div>
+            </div>
+
+            <button id="btnVolverPerfil" class="back-btn">
+                ← Volver al inicio
+            </button>
+
+        </section>
+
+    </main>
+
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+        <p>© 2026 SABERIX · Aprende jugando 🌸</p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
