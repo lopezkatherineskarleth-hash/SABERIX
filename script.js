@@ -19,8 +19,8 @@ let sonidoActivo = true;
 // MÚSICA DE SABERIX
 // ========================================
 
-const musicaInicio = new Audio("audio/musica 1.mp3");
-const musicaCompetencia = new Audio("audio/musica 2.mp3");
+const musicaInicio = new Audio("Audio/Musica 1.mp3");
+const musicaCompetencia = new Audio("Audio/Musica 2.mp3");
 
 musicaInicio.loop = true;
 musicaCompetencia.loop = true;
